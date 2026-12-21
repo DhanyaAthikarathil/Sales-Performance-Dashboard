@@ -65,3 +65,6 @@ Data Source: Sample dataset created for practice-Public data.
 
 ## About me
 I'm a data administration and reporting professional with over six years' experience in quality control and compliance reporting. I'm currently completing the Microsoft Power BI Data Analyst and IBM Data Analyst certificates.
+www.linkedin.com/in/dhanya-athikarathil
+
+
